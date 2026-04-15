@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const API = "https://todo-app-wtqr.onrender.com";
+const API = "http://localhost:8000";
 
 function App() {
   const [tasks, setTasks] = useState([]);
